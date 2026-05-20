@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Semangat BUB EKA MELISA PUTRI</title>
+    <style>
+        body {
+            background: linear-gradient(to right, #ff9a9e, #fad0c4);
+            font-family: Arial, sans-serif;
+            text-align: center;
+            padding: 50px;
+            color: #333;
+        }
+        .card {
+            background: white;
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+            display: inline-block;
+        }
+        h1 {
+            color: #ff4b5c;
+        }
+        button {
+            padding: 10px 20px;
+            border: none;
+            border-radius: 10px;
+            background: #ff4b5c;
+            color: white;
+            font-size: 16px;
+            cursor: pointer;
+        }
+        button:hover {
+            background: #ff1e3c;
+        }
+    </style>
+</head>
+<body>
+
+<div class="card">
+    <h1>CEPAT SEMBUH YAA KAMU EKA MELISA PUTRI</h1>
+    <p>
+        Aku tau kamu lagi ga enak badan <br>
+        Tapi kamu harus kuat yaa 💪<br>
+        Jangan lupa istirahat, minum obat, dan makan ya 🥺<br><br>
+        
+    </p>
+
+    <button onclick="semangat()">Klik Ini 💌</button>
+
+    <p id="pesan"></p>
+</div>
+
+<script>
+function semangat() {
+    document.getElementById("pesan").innerHTML =
+    "Semangat terus ya cantik 💖 ";
+}
+</script>
+
+</body>
+</html>
